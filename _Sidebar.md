@@ -1,10 +1,11 @@
 ### == ACCUEIL ==
-&rarr; [Présentation](/wiki)<br />
-&rarr; [Live Démo]<br />
-&rarr; [Encapsulation]<br />
-&rarr; [Contribuez !]
+&rarr; [Présentation](/grouan/bzh_fablab/wiki)<br />
+&rarr; [Visualisez la carte](/grouan/bzh_fablab/wiki/Visualiser-la-carte)<br />
+&rarr; [Encapsulez la carte](/grouan/bzh_fablab/wiki/Encapsuler-la-carte)<br />
+&rarr; [Contribuez !](/grouan/bzh_fablab/wiki/Contribuez-!)
 
 ### == PRATIQUE ==
-&rarr; [Technologies]<br />
-&rarr; [Licence]<br />
-&rarr; [Auteur]
+&rarr; [Press Corner](/grouan/bzh_fablab/wiki/Press-Corner)
+&rarr; [Technologies](/grouan/bzh_fablab/wiki/Technologies)<br />
+&rarr; [Licences](/grouan/bzh_fablab/wiki/Licence)<br />
+&rarr; [Auteur](/grouan/bzh_fablab/wiki/Auteur)
