@@ -4,3 +4,15 @@
 <hr />
 
 <a href="http://bit.ly/DataGouvFabLabs" target="_blank"><img src="https://raw.githubusercontent.com/grouan/bzh_fablab/master/img/wiki/datagouv_logo.png" alt="DataGouv : Carte des FabLabs & Tiers-Lieux de Bretagne" /></a> <a href="http://bit.ly/GeoBretagneFabLabs" target="_blank"><img src="https://raw.githubusercontent.com/grouan/bzh_fablab/master/img/wiki/geobretagne_logo.png" alt="GéoBretagne : Carte des FabLabs & Tiers-Lieux de Bretagne" /></a>
+
+<hr />
+
+BZHLab : Ressources cartographiques ➡️ http://bzhlab.wikidot.com/ressources
+
+<hr />
+
+Movilab : Cartes & annuaires ➡️ http://movilab.org/index.php?title=Liste_des_Tiers-Lieux
+
+<hr />
+
+Les Fabriques du Ponant : Les FabLabs yen a plein en Bretagn ➡️ http://wiki.lesfabriquesduponant.net/index.php?title=Accueil
