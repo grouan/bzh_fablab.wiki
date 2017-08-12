@@ -1,7 +1,7 @@
 # Pôles
 La Carte recense les points suivants :
 
-| **&nbsp;** | **PÔLE** | **DESCRIPTION** |
+| **MARQUEUR** | **PÔLE** | **DESCRIPTION** |
 | --- | --- | --- |
 | <img src="https://raw.githubusercontent.com/grouan/bzh_fablab/master/img/osm_marker_fablabMIT.png" /> | **FabLabs MIT** | Laboratoires de fabrication répondant de [la Charte des FabLabs](http://fab.cba.mit.edu/about/charter/) et labellisés par [la Fab Foundation](http://fabfoundation.org) |
 | <img src="https://raw.githubusercontent.com/grouan/bzh_fablab/master/img/osm_marker_fablab.png" /> | **FabLabs** | Lieux de fabrication s'inspirant de [la Charte des FabLabs](http://fab.cba.mit.edu/about/charter/) |
