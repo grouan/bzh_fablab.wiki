@@ -1,12 +1,12 @@
 ## // v.3 / fablabs_bretagne.php
-+ Lien direct : le fichier <code>fablabs_bretagne.php</code> récupère automatiquement les sources et les images depuis le dépôt Github
++ Lien direct : le fichier <code>fablabs_bretagne.php</code> récupère automatiquement les sources et les images depuis le dépôt :octocat: Github.
 
 + Package <code>img</code> comprenant les images PNG des différents marqueurs et icones des réseaux sociaux.
 
 + Mêmes paramétrages que pour la v.1, et toujours fonctionnel sous CMS.
 
 ## // v.2 / fablabs_bretagne.php
-+ Carte dynamique plein écran, qui récupère les sources du fichier <code>map_bzh_fablab.geojson</code> et affiche automatiquement les marqueurs sur la map.
+Carte à affichage dynamique en plein écran, qui récupère les sources du fichier <code>map_bzh_fablab.geojson</code> joint et affiche automatiquement les marqueurs et les infos sur la map.
 
 + Mêmes paramétrages que pour la v.1, et toujours fonctionnel sous CMS.
 
