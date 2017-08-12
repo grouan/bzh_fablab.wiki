@@ -12,7 +12,7 @@ La Carte recense les éléments suivants :
 | <img src="https://raw.githubusercontent.com/grouan/bzh_fablab/master/img/osm_marker_fablabMIT.png" /> | **FabLabs MIT** | Laboratoires de fabrication répondant de [la Charte des FabLabs](http://fab.cba.mit.edu/about/charter/) et labellisés par [la Fab Foundation](http://fabfoundation.org) |
 | <img src="https://raw.githubusercontent.com/grouan/bzh_fablab/master/img/osm_marker_fablab.png" /> | **FabLabs** | Lieux de fabrication s'inspirant de [la Charte des FabLabs](http://fab.cba.mit.edu/about/charter/) |
 | <img src="https://raw.githubusercontent.com/grouan/bzh_fablab/master/img/osm_marker_makerspace.png" /> | **Makerspaces** | Lieux / ateliers de fabrication |
-| <img src="https://raw.githubusercontent.com/grouan/bzh_fablab/master/img/osm_marker_hakerspace.png" /> | **Hackerspaces** | xxx |
+| <img src="https://raw.githubusercontent.com/grouan/bzh_fablab/master/img/osm_marker_hakerspace.png" /> | **Hackerspaces** | Lieu protéïforme qui utilise les technologies et le numérique comme levier pour produire et partager des idées ou des projets [&rarr;](https://www.slideshare.net/slidesharefing/tour-dhorizon-des-fab-labs) |
 | <img src="https://raw.githubusercontent.com/grouan/bzh_fablab/master/img/osm_marker_tierslieu.png" /> | **Tiers-Lieux** | xxx |
 | <img src="https://raw.githubusercontent.com/grouan/bzh_fablab/master/img/osm_marker_usages.png" /> | **Usages** | xxx |
 | <img src="https://raw.githubusercontent.com/grouan/bzh_fablab/master/img/osm_marker_formation.png" /> | **Formation / Recherche** | xxx |
