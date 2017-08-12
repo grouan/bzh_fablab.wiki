@@ -1,12 +1,16 @@
-# La Carte
 La Carte est accessible sous différentes formes :
 
-| **Forme** | **Permalien** |
+# Plein écran
 | :--- | :--- |
-| Carte plein écran | http://guillaume-rouan.net/blog/fablabzh_map/fablabs_bretagne.php |
-| Liste des Pôles | http://guillaume-rouan.net/blog/fablabzh_map/fablabs_bzh_liste.php |
-| Carte originelle | http://guillaume-rouan.net/blog/2015/10/10/carte-des-fablab-de-bretagne/ |
+| Carte plein écran | http://bit.ly/MapLabsBZH_PleinEcran |
 
-Pour intégrer la Carte à votre site web : [utilisez le code d'encapsulation](/grouan/bzh_fablab/wiki/Encapsuler-la-carte) (_embed code_)
+&rarr; Pour intégrer la Carte à votre site web : [utilisez le code d'encapsulation](/grouan/bzh_fablab/wiki/Encapsuler-la-carte) (_embed code_)
 
-# La liste
+
+# Liste des Pôles
+| :--- | :--- |
+| Liste des Pôles | http://bit.ly/MapLabsBZH_Liste |
+
+# Article originel
+| :--- | :--- |
+| Article originel | http://bit.ly/MapLabsBZH_Article |
