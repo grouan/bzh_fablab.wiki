@@ -28,5 +28,4 @@ La Carte recense les points suivants :
 Afin d'améliorer l'expérience utilisateur ainsi que la valorisation des Pôles, un travail est actuellement en cours sur ce sujet...
 
 # Géolocalisation
-Si possible au bâtiment !
-Pour les Pôles ne disposant pas de local ou ayant une activité mobile, la géolocalisation pointe sur le centre-ville. Toutes les informations étant accessibles, comme d'habitude, au sein de la description du Pôle.
+Les marqueurs de géolocalisation pointent – aussi précisemment que possible – sur le bâtiment même où se situe le Pôle. Pour ceux qui ne disposent pas de local ou qui pratiquent en mobilité, la géolocalisation pointe sur le centre de la ville où se tient l'activité en question. Toutes les informations étant accessibles, comme d'habitude, au sein de la description du Pôle.
