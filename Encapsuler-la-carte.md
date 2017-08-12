@@ -1,8 +1,9 @@
 # // Intégrer
-Pour intégrer la Carte à votre site web, copiez le code d'encapsulation (embed code) suivant :
+Pour intégrer la Carte à votre site web, copiez le code d'encapsulation (_embed code_) suivant :
 
-`<iframe width="800" height="600" src="http://guillaume-rouan.net/blog/fablabzh_map/fablabs_bretagne.php" name="Carte des FabLabs & Tiers-Lieux de Bretagne" style="border:0px;"></iframe>`
-
+```html
+<iframe width="800" height="600" src="http://guillaume-rouan.net/blog/fablabzh_map/fablabs_bretagne.php" name="Carte des FabLabs & Tiers-Lieux de Bretagne" style="border:0px;"></iframe>
+```
 
 Puis collez-le (en mode HTML) au sein de votre article, de votre template, de votre colonne...
 
