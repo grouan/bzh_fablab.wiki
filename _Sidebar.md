@@ -1,5 +1,6 @@
 ### == ACCUEIL ==
 &bull; [PRÉSENTATION](/grouan/bzh_fablab/wiki)<br />
+&bull; [NOMENCLATURE](/grouan/bzh_fablab/wiki/Nomenclature)<br />
 &bull; [VISUALISEZ LA CARTE](/grouan/bzh_fablab/wiki/Visualiser-la-carte)<br />
 &bull; [ENCAPSULEZ LA CARTE](/grouan/bzh_fablab/wiki/Encapsuler-la-carte)<br />
 &bull; [CONTRIBUEZ !](/grouan/bzh_fablab/wiki/Contribuez-!)
