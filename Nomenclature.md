@@ -1,8 +1,8 @@
 # Pôles
-La Carte recense les points suivants :
+La Carte recense les éléments suivants :
 
 | **MARQUEUR** | **PÔLE** | **DESCRIPTION** |
-| --- | --- | --- |
+| :---: | :--- | :--- |
 | <img src="https://raw.githubusercontent.com/grouan/bzh_fablab/master/img/osm_marker_fablabMIT.png" /> | **FabLabs MIT** | Laboratoires de fabrication répondant de [la Charte des FabLabs](http://fab.cba.mit.edu/about/charter/) et labellisés par [la Fab Foundation](http://fabfoundation.org) |
 | <img src="https://raw.githubusercontent.com/grouan/bzh_fablab/master/img/osm_marker_fablab.png" /> | **FabLabs** | Lieux de fabrication s'inspirant de [la Charte des FabLabs](http://fab.cba.mit.edu/about/charter/) |
 | <img src="https://raw.githubusercontent.com/grouan/bzh_fablab/master/img/osm_marker_makerspace.png" /> | **Makerspaces** | Lieux / ateliers de fabrication |
@@ -14,7 +14,7 @@ La Carte recense les points suivants :
 | <img src="https://raw.githubusercontent.com/grouan/bzh_fablab/master/img/osm_marker_frenchtech.png" /> | **FrenchTech** | Établissements labellisés [FrenchTech](http://www.lafrenchtech.com) |
 
 # Affiner la nomenclature
-Afin d'améliorer l'expérience utilisateur ainsi que la valorisation des Pôles, un travail est actuellement en cours sur ce sujet...
+Afin d'améliorer l'expérience utilisateur ainsi que la valorisation des Pôles, je mets sans cesse le métier
 
 # Géolocalisation
 Les marqueurs de géolocalisation pointent – aussi précisemment que possible – sur le bâtiment même où se situe le Pôle. Pour ceux qui ne disposent pas de local ou qui pratiquent en mobilité, la géolocalisation pointe sur le centre de la ville où se tient l'activité en question. Toutes les informations étant accessibles, comme d'habitude, au sein de la description du Pôle.
