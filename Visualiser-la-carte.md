@@ -18,7 +18,7 @@ La Carte est accessible sous différents formats :
 | http://bit.ly/MapLabsBZH_Liste |
 
 # // Article originel
-<a href="http://bit.ly/MapLabsBZH_Article" target="_blank"><img src="https://raw.githubusercontent.com/grouan/bzh_fablab/master/img/wiki/cover_article_700x350.jpg" /></a>
+<a href="http://bit.ly/MapLabsBZH_Article" target="_blank"><img src="https://raw.githubusercontent.com/grouan/bzh_fablab/master/img/wiki/cover_article_700x350.jpg" style="border:1px solid #DDD;" /></a>
 
 | **Permalien** |
 | :--- |
