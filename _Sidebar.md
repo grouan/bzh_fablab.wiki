@@ -1,11 +1,11 @@
-### &middot;&middot;&middot;{ MAP }&middot;&middot;&middot;
+### &middot;&middot;&middot; { MAP } &middot;&middot;&middot;
 &bull; [PRÉSENTATION](/grouan/bzh_fablab/wiki)<br />
 &bull; [NOMENCLATURE](/grouan/bzh_fablab/wiki/Nomenclature)<br />
 &bull; [VISUALISEZ LA CARTE](/grouan/bzh_fablab/wiki/Visualiser-la-carte)<br />
 &bull; [ENCAPSULEZ LA CARTE](/grouan/bzh_fablab/wiki/Encapsuler-la-carte)<br />
 &bull; [CONTRIBUEZ !](/grouan/bzh_fablab/wiki/Contribuez-!)
 
-### &middot;&middot;&middot;{ PRATIQUE }&middot;&middot;&middot;
+### &middot;&middot;&middot; { PRATIQUE } &middot;&middot;&middot;
 &bull; [PRESS CORNER](/grouan/bzh_fablab/wiki/Press-Corner)<br />
 &bull; [RÉFÉRENCES](/grouan/bzh_fablab/wiki/Références)<br />
 &bull; [FICHIERS](/grouan/bzh_fablab/wiki/Fichiers)<br />
