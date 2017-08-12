@@ -6,7 +6,7 @@ Ce projet, initié en 2015, est né d'une initiative ouverte visant à formalise
 
 Pour vous repérer dans ce wiki, utilisez le menu de droite :arrow_right:
 
-Utilisez le hashtag **#MapLabsBZH** pour en parler :rocket:
+Utilisez le hashtag **#MapLabsBZH** pour en parler :speech_balloon:
 
 <hr />
 
