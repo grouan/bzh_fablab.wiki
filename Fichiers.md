@@ -1,4 +1,5 @@
-Ce projet comprend un ensemble de fichiers dont voici le détail :
+Les fichiers se trouvent ici :octocat: https://github.com/grouan/bzh_fablab<br />
+Détail des fichiers :
 
 ## // img
 Dossier contenant les images nécessaires à l'affichage des informations de chaque Pôle sur la carte. Le sous-dossier `wiki` est utilisé pour les visuels du présent wiki et n'est donc pas indispensable.
