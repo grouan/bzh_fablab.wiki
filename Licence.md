@@ -3,7 +3,7 @@
 L'ensemble de ce projet, sauf mention contraire, est placé sous licence libre de droits propriétaires <a href="http://creativecommons.org/licenses/by/4.0/" target="_blank">Creative Commons CC-BY</a>.<br />
 <img src="https://raw.githubusercontent.com/grouan/bzh_fablab/master/img/wiki/cc-by.png" />
 
-## // Éléménts technologiques
+## // Éléments technologiques
 
 | **Élément** | **Source** | &nbsp; |
 | :--- | :--- | :--- |
