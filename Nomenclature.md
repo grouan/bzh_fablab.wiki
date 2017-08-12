@@ -11,12 +11,12 @@ La Carte recense les éléments suivants :
 | :---: | :--- | :--- |
 | <img src="https://raw.githubusercontent.com/grouan/bzh_fablab/master/img/osm_marker_fablabMIT.png" /> | **FabLabs MIT** | Laboratoires de fabrication répondant de [la Charte des FabLabs](http://fab.cba.mit.edu/about/charter/) et labellisés par [la Fab Foundation](http://fabfoundation.org) |
 | <img src="https://raw.githubusercontent.com/grouan/bzh_fablab/master/img/osm_marker_fablab.png" /> | **FabLabs** | Lieux de fabrication s'inspirant de [la Charte des FabLabs](http://fab.cba.mit.edu/about/charter/) |
-| <img src="https://raw.githubusercontent.com/grouan/bzh_fablab/master/img/osm_marker_makerspace.png" /> | **Makerspaces** | Lieux / ateliers de fabrication |
-| <img src="https://raw.githubusercontent.com/grouan/bzh_fablab/master/img/osm_marker_hakerspace.png" /> | **Hackerspaces** | Lieu protéïforme qui utilise les technologies et le numérique comme levier pour produire et partager des idées ou des projets [&rarr;](https://www.slideshare.net/slidesharefing/tour-dhorizon-des-fab-labs) |
-| <img src="https://raw.githubusercontent.com/grouan/bzh_fablab/master/img/osm_marker_tierslieu.png" /> | **Tiers-Lieux** | xxx |
-| <img src="https://raw.githubusercontent.com/grouan/bzh_fablab/master/img/osm_marker_usages.png" /> | **Usages** | xxx |
-| <img src="https://raw.githubusercontent.com/grouan/bzh_fablab/master/img/osm_marker_formation.png" /> | **Formation / Recherche** | xxx |
-| <img src="https://raw.githubusercontent.com/grouan/bzh_fablab/master/img/osm_marker_cantine.png" /> | **Cantines numériques** | xxx |
+| <img src="https://raw.githubusercontent.com/grouan/bzh_fablab/master/img/osm_marker_makerspace.png" /> | **Makerspaces** | Lieux / ateliers de fabrication ouverts, mettant à disposition des machines et facilitant le prototypage |
+| <img src="https://raw.githubusercontent.com/grouan/bzh_fablab/master/img/osm_marker_hakerspace.png" /> | **Hackerspaces** | Lieux protéïformes qui utilisent les technologies & le numérique comme levier pour produire et partager des idées ou des projets [&rarr;](https://www.slideshare.net/slidesharefing/tour-dhorizon-des-fab-labs) |
+| <img src="https://raw.githubusercontent.com/grouan/bzh_fablab/master/img/osm_marker_tierslieu.png" /> | **Tiers-Lieux** | Lieux hybrides basés sur la créativité, la proximité et l'échange, où convergent des dynamiques de développement économique, social & culturel [&rarr;](https://fr.wikipedia.org/wiki/Tiers-lieu) |
+| <img src="https://raw.githubusercontent.com/grouan/bzh_fablab/master/img/osm_marker_usages.png" /> | **Usages** | Lieux ou organisations remarquables par leur dynamisme en matière de facilitation & de dissémination des usages numériques |
+| <img src="https://raw.githubusercontent.com/grouan/bzh_fablab/master/img/osm_marker_formation.png" /> | **Formation / Recherche** | Formations diplomantes / certifiées par de grands centres universitaires ou écoles spécialisées + centres de recherche |
+| <img src="https://raw.githubusercontent.com/grouan/bzh_fablab/master/img/osm_marker_cantine.png" /> | **Cantines numériques / Coworking** | Lieux (business) d'échanges & de rencontres autour de l'innovation numérique affiliés au [Réseau des Cantines](http://techplaces.co) ou plus largement lieux proposant (notamment) des espaces de cotravail (_coworking_) |
 | <img src="https://raw.githubusercontent.com/grouan/bzh_fablab/master/img/osm_marker_frenchtech.png" /> | **FrenchTech** | Établissements labellisés [FrenchTech](http://www.lafrenchtech.com) |
 
 # // Affiner la nomenclature
