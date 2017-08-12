@@ -6,12 +6,7 @@ Ce projet, initié en 2015, est né d'une initiative ouverte visant à formalise
 
 Pour vous repérer dans ce wiki, utilisez le menu de droite :arrow_right:
 
-<a href="https://twitter.com/intent/tweet?button_hashtag=MapLabsBZH" class="twitter-hashtag-button" data-show-count="false">Tweet #MapLabsBZH</a><script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
-
-<a class="twitter-hashtag-button"
-  href="https://twitter.com/intent/tweet?text=%23MapLabsBZH"
-  data-size="large">
-Tweet</a>
+Utilisez <h3>#MapLabsBZH</h3> pour en parler :rocket:
 
 <hr />
 
