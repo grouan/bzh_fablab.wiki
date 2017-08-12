@@ -1,1 +1,1 @@
-CC-BY
+<img src="https://raw.githubusercontent.com/grouan/bzh_fablab/master/img/wiki/cc-by.png" />
