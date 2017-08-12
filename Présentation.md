@@ -6,8 +6,10 @@ Ce projet, initié en 2015, est à l’origine une initiative individuelle visan
 
 Elle recense les points suivants :
 
+
 <blockquote>
-<img src="https://raw.githubusercontent.com/grouan/bzh_fablab/master/img/osm_marker_fablabMIT.png" /> **FabLabs** : les lieux de fabrication s'inspirant de [la Charte des FabLabs](http://fab.cba.mit.edu/about/charter/)<br />
+
+<img src="https://raw.githubusercontent.com/grouan/bzh_fablab/master/img/osm_marker_fablabMIT.png" /> **FabLabs MIT** : les laboratoires de fabrication répondant de [la Charte des FabLabs](http://fab.cba.mit.edu/about/charter/) et labellisés par [la Fab Foundation](http://fabfoundation.org)<br />
 
 <img src="https://raw.githubusercontent.com/grouan/bzh_fablab/master/img/osm_marker_fablab.png" /> **FabLabs** : les lieux de fabrication s'inspirant de [la Charte des FabLabs](http://fab.cba.mit.edu/about/charter/)<br />
 
