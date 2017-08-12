@@ -1,7 +1,7 @@
 ### == ACCUEIL ==
 :beginner: [Présentation](/grouan/bzh_fablab/wiki)<br />
 :mag: [Visualisez la carte](/grouan/bzh_fablab/wiki/Visualiser-la-carte)<br />
-:loop: [Encapsulez la carte](/grouan/bzh_fablab/wiki/Encapsuler-la-carte)<br />
+:shell: [Encapsulez la carte](/grouan/bzh_fablab/wiki/Encapsuler-la-carte)<br />
 :zap: [Contribuez !](/grouan/bzh_fablab/wiki/Contribuez-!)
 
 ### == PRATIQUE ==
