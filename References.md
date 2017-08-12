@@ -7,7 +7,7 @@
 
 <hr />
 
-BZHLab : Ressources cartographiques ➡️ http://bzhlab.wikidot.com/ressources
+BZHLab : Lieux & matériels, recensement de ressources ➡️ http://bzhlab.wikidot.com/ressources
 
 <hr />
 
