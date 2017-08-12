@@ -1,4 +1,4 @@
-### &middot;&middot;&middot;{ ACCUEIL }&middot;&middot;&middot;
+### &middot;&middot;&middot;{ MAP }&middot;&middot;&middot;
 &bull; [PRÉSENTATION](/grouan/bzh_fablab/wiki)<br />
 &bull; [NOMENCLATURE](/grouan/bzh_fablab/wiki/Nomenclature)<br />
 &bull; [VISUALISEZ LA CARTE](/grouan/bzh_fablab/wiki/Visualiser-la-carte)<br />
