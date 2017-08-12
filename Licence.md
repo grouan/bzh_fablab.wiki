@@ -1,5 +1,10 @@
-L'ensemble de ce projet, sauf mention contraire, est placé sous licence libre de droits propriétaires <a href="http://creativecommons.org/licenses/by/4.0/" target="_blank">Creative Commons CC-BY</a>. Merci de mentionner l'auteur pour tout usage :smile:
+L'ensemble de ce projet, sauf mention contraire, est placé sous licence libre de droits propriétaires <a href="http://creativecommons.org/licenses/by/4.0/" target="_blank">Creative Commons CC-BY</a>.
 <img src="https://raw.githubusercontent.com/grouan/bzh_fablab/master/img/wiki/cc-by.png" />
+
+Merci de mentionner la source pour tout usage :smile:
+> **#MapLabsBZH**<br />
+> Carte des FabLabs & Tiers-Lieux de Bretagne<br />
+> https://grouan.github.io/bzh_fablab/
 
 | **Élément** | **Source** | &nbsp; |
 | :--- | :--- | :--- |
