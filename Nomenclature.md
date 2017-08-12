@@ -10,7 +10,7 @@ La Carte recense les éléments suivants :
 | **Marqueur** | **Type** | **Description** |
 | :---: | :--- | :--- |
 | <img src="https://raw.githubusercontent.com/grouan/bzh_fablab/master/img/osm_marker_fablabMIT.png" /> | **FabLabs MIT** | Laboratoires de fabrication répondant de [la Charte des FabLabs](http://fab.cba.mit.edu/about/charter/) et labellisés par [la Fab Foundation](http://fabfoundation.org) |
-| <img src="https://raw.githubusercontent.com/grouan/bzh_fablab/master/img/osm_marker_fablab.png" /> | **FabLabs** | Lieux de fabrication s'inspirant de [la Charte des FabLabs](http://fab.cba.mit.edu/about/charter/) |
+| <img src="https://raw.githubusercontent.com/grouan/bzh_fablab/master/img/osm_marker_fablab.png" /> | **FabLabs** | Lieux de fabrication s'inspirant (à des degrés divers) de [la Charte des FabLabs](http://fab.cba.mit.edu/about/charter/) |
 | <img src="https://raw.githubusercontent.com/grouan/bzh_fablab/master/img/osm_marker_makerspace.png" /> | **Makerspaces** | Lieux / ateliers de fabrication ouverts, mettant à disposition des machines et facilitant le prototypage |
 | <img src="https://raw.githubusercontent.com/grouan/bzh_fablab/master/img/osm_marker_hakerspace.png" /> | **Hackerspaces** | Lieux protéïformes qui utilisent les technologies & le numérique comme levier pour produire et partager des idées ou des projets [&rarr;](https://www.slideshare.net/slidesharefing/tour-dhorizon-des-fab-labs) |
 | <img src="https://raw.githubusercontent.com/grouan/bzh_fablab/master/img/osm_marker_tierslieu.png" /> | **Tiers-Lieux** | Lieux hybrides basés sur la créativité, la proximité et l'échange, où convergent des dynamiques de développement économique, social & culturel [&rarr;](https://fr.wikipedia.org/wiki/Tiers-lieu) |
