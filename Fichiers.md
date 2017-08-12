@@ -1,8 +1,21 @@
-Ce projet comprend à la fois le fichier source GeoJSON des lieux géolocalisés + les fichiers de récupération et d'affichage (v.2 PHP). Naturellement ces fichiers peuvent être utilisés indépendamment.
+Ce projet comprend un ensemble de fichiers dont voici le détail :
+
+## // img
+Dossier contenant les images nécessaires à l'affichage des informations de chaque Pôle sur la carte. Le sous-dossier `wiki` est utilisé pour les visuels du présent wiki et n'est donc pas indispensable.
 
 ## // map_bzh_fablab.geojson
-Données <b>GeoJSON</b> des FabLab, MakerSpace, HackerSpace, TiersLieu, Asso Usages numériques (...) de Bretagne.
-Les EPN (Espaces Publics Numériques) ne sont pas pris en compte. Ce fichier peut être utilisé notamment dans le cadre de l'élaboration d'une cartographie OpenStreetMap de ces lieux.
+Données **GeoJSON** des [FabLabs, MakerSpaces, HackerSpaces, Tiers-Lieux, Asso Usages numériques (...)](/grouan/bzh_fablab/wiki/Nomenclature) de Bretagne. Elles détaillent notamment :
+* le nom du Pôle
+* le type
+* l'adresse précise, avec CP et ville
+* le site web
+* le profil Twitter
+* le profil Facebook
+* le courriel
+* le flux RSS
+* les coordonnées GPS précises
+
+:warning: Les Espaces Publics Numériques (EPN) ne sont pas resencés, car des listings existent déjà et de longue date.
 
 ## // fablabs_bzh_liste.php
 Vous pouvez accéder à l'ensemble de ces références sous forme de liste. L'affichage vous permet ainsi de <b>trier</b> les différents éléments (par noms, par ville, par type...). Les sources sont les mêmes que pour la carte, ce qui garanti une mise à jour en temps réel !
