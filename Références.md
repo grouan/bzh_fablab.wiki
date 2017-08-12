@@ -15,4 +15,4 @@
 
 <hr />
 
-**Les Fabriques du Ponant** : Les FabLabs yen a plein en Bretagn ➡️ http://wiki.lesfabriquesduponant.net/index.php?title=Accueil
+**Les Fabriques du Ponant** : Les FabLabs il y en a plein en Bretagne ➡️ http://wiki.lesfabriquesduponant.net/index.php?title=Accueil
