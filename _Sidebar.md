@@ -1,8 +1,8 @@
 ### == ACCUEIL ==
-:one: [PRÉSENTATION](/grouan/bzh_fablab/wiki)<br />
-:two: [VISUALISEZ LA CARTE](/grouan/bzh_fablab/wiki/Visualiser-la-carte)<br />
-:three: [ENCAPSULEZ LA CARTE](/grouan/bzh_fablab/wiki/Encapsuler-la-carte)<br />
-:four: [CONTRIBUEZ !](/grouan/bzh_fablab/wiki/Contribuez-!)
+:heavy_minus_sign: [PRÉSENTATION](/grouan/bzh_fablab/wiki)<br />
+:heavy_minus_sign: [VISUALISEZ LA CARTE](/grouan/bzh_fablab/wiki/Visualiser-la-carte)<br />
+:heavy_minus_sign: [ENCAPSULEZ LA CARTE](/grouan/bzh_fablab/wiki/Encapsuler-la-carte)<br />
+:heavy_minus_sign: [CONTRIBUEZ !](/grouan/bzh_fablab/wiki/Contribuez-!)
 
 ### == PRATIQUE ==
 :round_pushpin: [PRESS CORNER](/grouan/bzh_fablab/wiki/Press-Corner)<br />
