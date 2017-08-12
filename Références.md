@@ -7,12 +7,12 @@
 
 <hr />
 
-**BZHLab** : Lieux & matériels, recensement de ressources ➡️ http://bzhlab.wikidot.com/ressources
+**BZHLab** : Lieux & matériels, recensement de ressources<br />➡️ http://bzhlab.wikidot.com/ressources
 
 <hr />
 
-**Movilab** : Cartes & annuaires ➡️ http://movilab.org/index.php?title=Liste_des_Tiers-Lieux
+**Movilab** : Cartes & annuaires<br />➡️ http://movilab.org/index.php?title=Liste_des_Tiers-Lieux
 
 <hr />
 
-**Les Fabriques du Ponant** : Les FabLabs il y en a plein en Bretagne ➡️ http://wiki.lesfabriquesduponant.net/index.php?title=Accueil
+**Les Fabriques du Ponant** : Les FabLabs il y en a plein en Bretagne<br />➡️ http://wiki.lesfabriquesduponant.net/index.php?title=Accueil
