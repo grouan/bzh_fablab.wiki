@@ -1,0 +1,1 @@
+Code d'encapsulation (embed code)
