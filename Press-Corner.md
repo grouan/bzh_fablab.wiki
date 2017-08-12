@@ -9,4 +9,4 @@
 
 # Contact Presse
 Pour toute information, contactez directement **Guillaume Rouan**<br />
-@grouan ➡️ [TWITTER](https://twitter.com/grouan) | [MASTODON](https://mamot.fr/@grouan) | [LINKEDIN](https://www.linkedin.com/in/grouan) | [BLOG](http://guillaume-rouan.net/blog/)
+@grouan ➡️ contact [at] guillaume-rouan [point] net | [TWITTER](https://twitter.com/grouan) | [MASTODON](https://mamot.fr/@grouan) | [LINKEDIN](https://www.linkedin.com/in/grouan) | [BLOG](http://guillaume-rouan.net/blog/)
