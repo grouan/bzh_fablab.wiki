@@ -6,6 +6,8 @@ Ce projet, initié en 2015, est né d'une initiative ouverte visant à formalise
 
 Pour vous repérer dans ce wiki, utilisez le menu de droite :arrow_right:
 
+<a href="https://twitter.com/intent/tweet?button_hashtag=MapLabsBZH" class="twitter-hashtag-button" data-show-count="false">Tweet #MapLabsBZH</a><script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
+
 <hr />
 
 <a href="http://bit.ly/DataGouvFabLabs" target="_blank"><img src="https://raw.githubusercontent.com/grouan/bzh_fablab/master/img/datagouv_logo.png" alt="DataGouv : Carte des FabLabs & Tiers-Lieux de Bretagne" /></a> <a href="http://bit.ly/GeoBretagneFabLabs" target="_blank"><img src="https://raw.githubusercontent.com/grouan/bzh_fablab/master/img/geobretagne_logo.png" alt="GéoBretagne : Carte des FabLabs & Tiers-Lieux de Bretagne" /></a>
