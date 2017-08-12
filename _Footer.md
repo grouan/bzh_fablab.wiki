@@ -1,1 +1,1 @@
-#MapLabsBZH | Carte des FabLabs de Bretagne & autres lieux de dissémination des usages numériques | [@grouan](http://twitter.com/grouan)
+🗺 #MapLabsBZH | Carte des FabLabs de Bretagne & autres lieux de dissémination des usages numériques
