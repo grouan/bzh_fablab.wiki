@@ -1,5 +1,5 @@
 ### == ACCUEIL ==
-&rarr; [Présentation]<br />
+&rarr; [Présentation](/wiki)<br />
 &rarr; [Live Démo]<br />
 &rarr; [Encapsulation]<br />
 &rarr; [Contribuez !]
