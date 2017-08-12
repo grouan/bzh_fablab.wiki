@@ -7,6 +7,7 @@
 
 ### &middot;&middot;&middot;{ PRATIQUE }&middot;&middot;&middot;
 &bull; [PRESS CORNER](/grouan/bzh_fablab/wiki/Press-Corner)<br />
+&bull; [RÉFÉRENCES](/grouan/bzh_fablab/wiki/References)<br />
 &bull; [TECHNOLOGIES](/grouan/bzh_fablab/wiki/Technologies)<br />
 &bull; [VERSIONS](/grouan/bzh_fablab/wiki/Versions)<br />
 &bull; [LICENCES](/grouan/bzh_fablab/wiki/Licence)<br />
