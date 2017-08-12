@@ -1,6 +1,7 @@
 La Carte est accessible sous différentes formes :
 
 # Plein écran
+| **Forme** | **Permalien** |
 | :--- | :--- |
 | Carte plein écran | http://bit.ly/MapLabsBZH_PleinEcran |
 
@@ -8,9 +9,11 @@ La Carte est accessible sous différentes formes :
 
 
 # Liste des Pôles
+| **Forme** | **Permalien** |
 | :--- | :--- |
 | Liste des Pôles | http://bit.ly/MapLabsBZH_Liste |
 
 # Article originel
+| **Forme** | **Permalien** |
 | :--- | :--- |
 | Article originel | http://bit.ly/MapLabsBZH_Article |
