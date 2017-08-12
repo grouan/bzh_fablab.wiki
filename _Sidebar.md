@@ -1,11 +1,11 @@
 ### == ACCUEIL ==
-:beginner: [Présentation](/grouan/bzh_fablab/wiki)<br />
-:mag: [Visualisez la carte](/grouan/bzh_fablab/wiki/Visualiser-la-carte)<br />
-:shell: [Encapsulez la carte](/grouan/bzh_fablab/wiki/Encapsuler-la-carte)<br />
-:zap: [Contribuez !](/grouan/bzh_fablab/wiki/Contribuez-!)
+:beginner: [PRÉSENTATION](/grouan/bzh_fablab/wiki)<br />
+:mag: [VISUALISEZ LA CARTE](/grouan/bzh_fablab/wiki/Visualiser-la-carte)<br />
+:shell: [ENCAPSULEZ LA CARTE](/grouan/bzh_fablab/wiki/Encapsuler-la-carte)<br />
+:zap: [CONTRIBUEZ !](/grouan/bzh_fablab/wiki/Contribuez-!)
 
 ### == PRATIQUE ==
-:newspaper: [Press Corner](/grouan/bzh_fablab/wiki/Press-Corner)<br />
-:floppy_disk: [Technologies](/grouan/bzh_fablab/wiki/Technologies)<br />
-:unlock: [Licences](/grouan/bzh_fablab/wiki/Licence)<br />
-:eyeglasses: [Auteur](/grouan/bzh_fablab/wiki/Auteur)
+:newspaper: [PRESS CORNER](/grouan/bzh_fablab/wiki/Press-Corner)<br />
+:computer: [TECHNOLOGIES](/grouan/bzh_fablab/wiki/Technologies)<br />
+:unlock: [LICENCES](/grouan/bzh_fablab/wiki/Licence)<br />
+:eyeglasses: [AUTEUR](/grouan/bzh_fablab/wiki/Auteur)
