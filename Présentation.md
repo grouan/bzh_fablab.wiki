@@ -5,7 +5,8 @@ Bienvenue sur la **Carte Open Source & collaborative des FabLabs & autres lieux 
 Ce projet, initié en 2015, est à l’origine une initiative individuelle visant à formaliser une documentation inexistante jusqu’à lors et à améliorer la visibilité des espaces / services / projets qui œuvrent d’une même dynamique sur le territoire breton. Collaborative, libre et Open Source, cette carte est désormais en crowdsourcing et pleinement accessible. Ainsi, vous pouvez librement y contribuer, l’utiliser, l’intégrer à vos sites web, la modifier, l’adapter, la remixer…
 
 Elle recense les points suivants :
-<div style="margin-left:30px;">
+
+<blockquote>
 <img src="https://raw.githubusercontent.com/grouan/bzh_fablab/master/img/osm_marker_fablabMIT.png" style="float-left;margin:0px 10px 20px 0px;" /> **FabLabs MIT** : les laboratoires de fabrication répondant de [la Charte des FabLabs](http://fab.cba.mit.edu/about/charter/) et labellisés par [la FabFoundation (MIT)](http://fabfoundation.org)<br />
 
 <img src="https://raw.githubusercontent.com/grouan/bzh_fablab/master/img/osm_marker_fablab.png" /> **FabLabs** : les lieux de fabrication s'inspirant de [la Charte des FabLabs](http://fab.cba.mit.edu/about/charter/)<br />
@@ -23,8 +24,8 @@ Elle recense les points suivants :
 <img src="https://raw.githubusercontent.com/grouan/bzh_fablab/master/img/osm_marker_cantine.png" /> **Cantines numériques** : <br />
 
 <img src="https://raw.githubusercontent.com/grouan/bzh_fablab/master/img/osm_marker_frenchtech.png" /> **FrenchTech** : les pôles labellisés [FrenchTech](http://www.lafrenchtech.com)
+</blockquote>
 
-</div>
 
 Cette carte est également disponible sur les plateformes suivantes :
 
