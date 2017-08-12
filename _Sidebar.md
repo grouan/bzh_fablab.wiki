@@ -6,6 +6,6 @@
 
 ### == PRATIQUE ==
 :newspaper: [Press Corner](/grouan/bzh_fablab/wiki/Press-Corner)<br />
-:fuelpump: [Technologies](/grouan/bzh_fablab/wiki/Technologies)<br />
+:floppy_disk: [Technologies](/grouan/bzh_fablab/wiki/Technologies)<br />
 :unlock: [Licences](/grouan/bzh_fablab/wiki/Licence)<br />
 :eyeglasses: [Auteur](/grouan/bzh_fablab/wiki/Auteur)
