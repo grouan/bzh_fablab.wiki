@@ -1,7 +1,11 @@
-# Ajouter
+# Ajouter un Pôle
 
-# Modifier
+# Modifier une adresse / géolocalisation
 
-# Supprimer
+# Renommer un Pôle
+
+# Supprimer un Pôle
 
 # Proposer des améliorations
+
+# Autres contributions
