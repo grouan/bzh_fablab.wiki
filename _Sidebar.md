@@ -8,5 +8,6 @@
 ### == PRATIQUE ==
 &bull; [PRESS CORNER](/grouan/bzh_fablab/wiki/Press-Corner)<br />
 &bull; [TECHNOLOGIES](/grouan/bzh_fablab/wiki/Technologies)<br />
+&bull; [VERSIONS](/grouan/bzh_fablab/wiki/Versions)<br />
 &bull; [LICENCES](/grouan/bzh_fablab/wiki/Licence)<br />
 &bull; [AUTEUR](/grouan/bzh_fablab/wiki/Auteur)
