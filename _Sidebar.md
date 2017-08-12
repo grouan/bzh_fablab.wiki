@@ -1,4 +1,4 @@
-### == ACCUEIL ==
+### &equiv;&equiv; ACCUEIL &equiv;&equiv;
 &bull; [PRÉSENTATION](/grouan/bzh_fablab/wiki)<br />
 &bull; [NOMENCLATURE](/grouan/bzh_fablab/wiki/Nomenclature)<br />
 &bull; [VISUALISEZ LA CARTE](/grouan/bzh_fablab/wiki/Visualiser-la-carte)<br />
