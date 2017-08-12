@@ -1,1 +1,1 @@
-🗺 #MapLabsBZH | Carte des FabLabs de Bretagne & autres lieux de dissémination des usages numériques
+:beginner: #MapLabsBZH | Carte des FabLabs de Bretagne & autres lieux de dissémination des usages numériques
