@@ -23,4 +23,4 @@ La Carte recense les éléments suivants :
 Afin d'optimiser l'expérience utilisateur ainsi que la valorisation des espaces, je mets régulièrement la trame sur le métier et recherche sans cesse des solutions innovantes d'amélioration. Si vous souhaitez apporter votre pierre à l'édifice [vous êtes les bienvenus :thumbsup:](/grouan/bzh_fablab/wiki/Contribuez-!)
 
 # // Géolocalisation
-Les marqueurs de géolocalisation pointent – aussi précisemment que possible – sur le :office: bâtiment même où se situe le Pôle. Pour ceux qui ne disposent pas de local ou qui pratiquent en mobilité, la géolocalisation pointe sur le centre de la ville où se tient l'activité en question. Toutes les informations étant accessibles, comme d'habitude, au sein de la description du Pôle.
+Les marqueurs de géolocalisation pointent – aussi précisemment que possible – sur le :office: bâtiment même où se situe le Pôle. Pour ceux qui ne disposent pas de local ou qui pratiquent en mobilité, la géolocalisation pointe sur le centre de la ville où se tient l'activité. Toutes les informations étant accessibles, comme d'habitude, au sein de la description du Pôle.
