@@ -3,6 +3,7 @@ Pour intégrer la Carte à votre site web, copiez le code d'encapsulation (embed
 
 <script src="https://gist.github.com/grouan/958043edf18176f37614f78452128132.js"></script>
 
+
 Puis collez-le (en mode HTML) au sein de votre article, de votre template, de votre colonne...
 
 # // Adaptez
