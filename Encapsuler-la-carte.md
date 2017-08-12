@@ -1,4 +1,4 @@
-# // Intégrer
+# // Intégrez
 Pour intégrer la Carte à votre site web, copiez le code d'encapsulation (_embed code_) suivant :
 
 ```html
