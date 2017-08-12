@@ -8,6 +8,8 @@ Pour vous repérer dans ce wiki, utilisez le menu de droite :arrow_right:
 
 Utilisez le hashtag **#MapLabsBZH** pour en parler :speech_balloon:
 
+<img src="https://raw.githubusercontent.com/grouan/bzh_fablab/master/img/wiki/cc-by.png" />
+
 <hr />
 
 <a href="http://bit.ly/DataGouvFabLabs" target="_blank"><img src="https://raw.githubusercontent.com/grouan/bzh_fablab/master/img/wiki/datagouv_logo.png" alt="DataGouv : Carte des FabLabs & Tiers-Lieux de Bretagne" /></a><br />
