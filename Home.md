@@ -8,7 +8,7 @@ Pour vous orienter dans ce wiki, nul besoin de carte : utilisez le menu de droit
 
 <hr />
 
-Utilisez le hashtag **#MapLabsBZH** pour en parler :speech_balloon:
+Utilisez le hashtag **#MapLabBZH** pour en parler :speech_balloon:
 
 <img src="https://raw.githubusercontent.com/grouan/bzh_fablab/master/img/wiki/cc-by.png" />
 
