@@ -14,7 +14,8 @@
 > @grouan ➡️ [TWITTER](https://twitter.com/grouan) | [MASTODON](https://mamot.fr/@grouan) | [LINKEDIN](https://www.linkedin.com/in/grouan) | [BLOG](http://guillaume-rouan.net/blog/)
 
 ### Logo
-Téléchargez le logo (PNG, 250px/226px) ➡️ https://github.com/grouan/bzh_fablab/blob/master/img/wiki/maplabbzh_logo_250x226.png
+> Téléchargez le logo (PNG, 250px/226px)<br />
+> ➡️ https://github.com/grouan/bzh_fablab/blob/master/img/wiki/maplabbzh_logo_250x226.png
 
 ### Pour mentionner la carte :
 > **#MapLabBZH**<br />
