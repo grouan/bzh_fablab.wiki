@@ -1,4 +1,5 @@
-<img src="https://raw.githubusercontent.com/grouan/bzh_fablab/master/img/wiki/cover_map_700x350.jpg" alt="Carte des FabLabs & Tiers-Lieux de Bretagne — Guillaume Rouan" />
+<!--<img src="https://raw.githubusercontent.com/grouan/bzh_fablab/master/img/wiki/cover_map_700x350.jpg" alt="Carte des FabLabs & Tiers-Lieux de Bretagne — Guillaume Rouan" />-->
+<img src="https://raw.githubusercontent.com/grouan/bzh_fablab/master/img/wiki/maplabbzh_logo_250x226.png" alt="Carte des FabLabs & Tiers-Lieux de Bretagne — Guillaume Rouan — #MapLabBZH" />
 
 <h2>Bienvenue sur<br />la Carte des FabLabs & Tiers-Lieux de Bretagne</h2>
 
