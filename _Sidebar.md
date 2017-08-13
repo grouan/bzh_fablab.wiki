@@ -3,7 +3,7 @@
 &ndash; [NOMENCLATURE](/grouan/bzh_fablab/wiki/Nomenclature)<br />
 &ndash; [VISUALISEZ LA CARTE](/grouan/bzh_fablab/wiki/Visualiser-la-carte)<br />
 &ndash; [ENCAPSULEZ LA CARTE](/grouan/bzh_fablab/wiki/Encapsuler-la-carte)<br />
-&ndash; [TÉLÉCHARGEZ LES SOURCES](/grouan/bzh_fablab)<br />
+&ndash; [TÉLÉCHARGEZ LES SOURCES](/grouan/bzh_fablab/archive/master.zip)<br />
 &ndash; [CONTRIBUEZ !](/grouan/bzh_fablab/wiki/Contribuez-!)
 
 ### &middot;&middot;&middot; { PRATIQUE } &middot;&middot;&middot;
