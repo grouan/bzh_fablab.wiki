@@ -6,8 +6,6 @@ Ce projet, initié en 2015, est né d'une initiative ouverte visant à formalise
 
 Pour vous orienter dans ce wiki, nul besoin de carte : utilisez le menu de droite :arrow_right:
 
-:computer: <a href="/grouan/bzh_fablab/archive/master.zip" target="_blank"><div style="background-color:#E4F6A2;padding:8px;">Téléchargez les sources</div></a>
-
 <hr />
 
 Utilisez le hashtag **#MapLabBZH** pour en parler :speech_balloon:
