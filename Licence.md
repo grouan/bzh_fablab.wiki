@@ -16,7 +16,7 @@ L'ensemble de ce projet, sauf mention contraire, est placé sous licence libre d
 ## // Mentions
 Merci de mentionner la source pour tout usage :smile:
 
-> **#MapLabsBZH**<br />
+> **#MapLabBZH**<br />
 > Titre : "Carte des FabLabs & Tiers-Lieux de Bretagne"<br />
 > Permalien : https://grouan.github.io/bzh_fablab/<br />
 > Auteur : Guillaume Rouan
