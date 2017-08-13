@@ -16,5 +16,5 @@ Pour mentionner la carte :
 > **#MapLabBZH**<br />
 > Titre : "Carte des FabLabs & Tiers-Lieux de Bretagne"<br />
 > Permalien : https://grouan.github.io/bzh_fablab/<br />
-> Auteur : Guillaume Rouan
+> Auteur : Guillaume Rouan<br />
 > Mention / Tag Réseaux sociaux : `@grouan #MapLabBZH`
