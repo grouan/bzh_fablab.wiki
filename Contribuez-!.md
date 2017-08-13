@@ -29,4 +29,4 @@ Copiez-collez le code suivant :
 
 ```html
 <a href="https://grouan.github.io/bzh_fablab/"><img src="https://raw.githubusercontent.com/grouan/bzh_fablab/master/img/wiki/maplabbzh_partenaire_380x120_negatif.png" alt="Carte des FabLabs & Tiers-Lieux de Bretagne #MapLabBZH" /></a>
-``` |
+```
