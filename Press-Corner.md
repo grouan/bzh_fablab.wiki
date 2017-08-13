@@ -9,5 +9,12 @@
 
 # // Contact Presse
 Pour toute information, contactez directement **Guillaume Rouan**<br />
-:mailbox: contact [at] guillaume-rouan [point] net<br />
-@grouan ➡️ [TWITTER](https://twitter.com/grouan) | [MASTODON](https://mamot.fr/@grouan) | [LINKEDIN](https://www.linkedin.com/in/grouan) | [BLOG](http://guillaume-rouan.net/blog/)
+> :mailbox: contact [at] guillaume-rouan [point] net<br />
+> @grouan ➡️ [TWITTER](https://twitter.com/grouan) | [MASTODON](https://mamot.fr/@grouan) | [LINKEDIN](https://www.linkedin.com/in/grouan) | [BLOG](http://guillaume-rouan.net/blog/)
+
+Pour mentionner la carte :
+> **#MapLabBZH**<br />
+> Titre : "Carte des FabLabs & Tiers-Lieux de Bretagne"<br />
+> Permalien : https://grouan.github.io/bzh_fablab/<br />
+> Auteur : Guillaume Rouan
+> Mention / Tag Réseaux sociaux : `@grouan #MapLabBZH`
