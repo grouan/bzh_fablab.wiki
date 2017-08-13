@@ -8,11 +8,15 @@
 | Unidivers | Les FAB LABS en Bretagne : au cœur d’une 3e Révolution industrielle ? | https://www.unidivers.fr/fab-labs-bretagne/ |
 
 # // Contact Presse
-Pour toute information, contactez directement **Guillaume Rouan**<br />
+
+### Pour toute information, contactez directement **Guillaume Rouan**<br />
 > :mailbox: contact [at] guillaume-rouan [point] net<br />
 > @grouan ➡️ [TWITTER](https://twitter.com/grouan) | [MASTODON](https://mamot.fr/@grouan) | [LINKEDIN](https://www.linkedin.com/in/grouan) | [BLOG](http://guillaume-rouan.net/blog/)
 
-Pour mentionner la carte :
+### Logo
+Téléchargez le logo (PNG, 250px/226px) ➡️ https://github.com/grouan/bzh_fablab/blob/master/img/wiki/maplabbzh_logo_250x226.png
+
+### Pour mentionner la carte :
 > **#MapLabBZH**<br />
 > Titre : "Carte des FabLabs & Tiers-Lieux de Bretagne"<br />
 > Permalien : https://grouan.github.io/bzh_fablab/<br />
