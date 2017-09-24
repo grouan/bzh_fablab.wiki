@@ -1,34 +1,18 @@
-# Ajouter un Pôle
+<img src="https://raw.githubusercontent.com/grouan/bzh_fablab/master/img/wiki/cover_contribuer_700px.jpg" alt="#MapLabBZH : Contribuez !" />
 
-# Modifier une adresse / géolocalisation
+Accédez à <a href="http://guillaume-rouan.net/maplabbzh/maplabbzh_contribuer.php" target="_blank">l'espace de contributions</a>. Vous pourrez directement :
 
-# Renommer un Pôle
+* Ajouter un nouveau pôle
+* Supprimer un pôle
+* Ajouter de nouvelles infos à un pôle
+* Modifier les informations d'un pôle
+* Suggérer des améliorations
+* Autres contributions
 
-# Supprimer un Pôle
+NB : vous ne modifiez pas directement le fichier source. Votre contribution me parvient par courriel et, après quelques vérifications d'usage, je modifie celui-ci et vous en informe via les réseaux sociaux.
 
-# Proposer des améliorations
+# Soutenez #MapLabBZH
 
-# Autres contributions
-
-# Soutenez le réseau
-Si vous êtes présent sur la Carte et que vous souhaitez rendre visible votre appartenance au réseau, parce que vous êtes de nature enthousiaste :dancers: ou parce que vous croyez secrètement aux bienfaits du netlinking :smiling_imp: :
-
-### Fond blanc
-<a href="https://grouan.github.io/bzh_fablab/"><img src="https://raw.githubusercontent.com/grouan/bzh_fablab/master/img/wiki/maplabbzh_partenaire_380x120.png" alt="Carte des FabLabs & Tiers-Lieux de Bretagne #MapLabBZH" /></a>
-
-Copiez-collez le code suivant :
-
-```html
-<a href="https://grouan.github.io/bzh_fablab/"><img src="https://raw.githubusercontent.com/grouan/bzh_fablab/master/img/wiki/maplabbzh_partenaire_380x120.png" alt="Carte des FabLabs & Tiers-Lieux de Bretagne #MapLabBZH" /></a>
-```
-
-### Fond noir
-<a href="https://grouan.github.io/bzh_fablab/"><img src="https://raw.githubusercontent.com/grouan/bzh_fablab/master/img/wiki/maplabbzh_partenaire_380x120_negatif.png" alt="Carte des FabLabs & Tiers-Lieux de Bretagne #MapLabBZH" /></a>
-
-Copiez-collez le code suivant :
-
-```html
-<a href="https://grouan.github.io/bzh_fablab/"><img src="https://raw.githubusercontent.com/grouan/bzh_fablab/master/img/wiki/maplabbzh_partenaire_380x120_negatif.png" alt="Carte des FabLabs & Tiers-Lieux de Bretagne #MapLabBZH" /></a>
-```
-
-# Faites un don
+* Faites-nous part de votre entousiasme !
+* Participez au développement
+* Faites un don
