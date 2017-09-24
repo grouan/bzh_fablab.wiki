@@ -1,7 +1,7 @@
 La Carte est accessible sous différents formats, quel que soit votre appareil (ordinateur fixe, portable, tablette, smartphone...) :
 
 # // --- LA LISTE
-<a href="http://bit.ly/MapLabsBZH_Liste" target="_blank"><img src="https://raw.githubusercontent.com/grouan/bzh_fablab/master/img/wiki/cover_liste_700x350.jpg" /></a>
+<a href="http://bit.ly/MapLabBZH_liste" target="_blank"><img src="https://raw.githubusercontent.com/grouan/bzh_fablab/master/img/wiki/cover_liste_700x350.jpg" /></a>
 
 | **Permalien** |
 | :--- |
@@ -21,7 +21,7 @@ La Liste est l'entrée de référence de la Carte. Elle présente l'ensemble des
 <hr />
 
 # // --- LA CARTE
-<a href="http://bit.ly/MapLabsBZH_PleinEcran" target="_blank"><img src="https://raw.githubusercontent.com/grouan/bzh_fablab/master/img/wiki/cover_map_700x350.jpg" /></a>
+<a href="http://bit.ly/MapLabBZH_carte" target="_blank"><img src="https://raw.githubusercontent.com/grouan/bzh_fablab/master/img/wiki/cover_map_tranches_700x350.jpg" /></a>
 
 | **Permalien** |
 | :--- |
@@ -39,7 +39,7 @@ NB : vous pouvez également utiliser les attributs de personnalisation (Cf. 1).
 <hr />
 
 # // --- L'ARTICLE
-<a href="http://bit.ly/MapLabsBZH_Article" target="_blank"><img src="https://raw.githubusercontent.com/grouan/bzh_fablab/master/img/wiki/cover_article_700x350.jpg" style="border:1px solid #DDD;" /></a>
+<a href="http://bit.ly/MapLabBZH_Article" target="_blank"><img src="https://raw.githubusercontent.com/grouan/bzh_fablab/master/img/wiki/cover_article_700x350.jpg" style="border:1px solid #DDD;" /></a>
 
 | **Permalien** |
 | :--- |
