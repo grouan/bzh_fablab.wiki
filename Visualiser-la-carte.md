@@ -1,7 +1,7 @@
 La Carte est accessible sous différents formats, quel que soit votre appareil (ordinateur fixe, portable, tablette, smartphone...) :
 
 # // --- LA LISTE
-<a href="http://bit.ly/MapLabBZH_liste" target="_blank"><img src="https://raw.githubusercontent.com/grouan/bzh_fablab/master/img/wiki/cover_liste_700x350.jpg" /></a>
+<a href="http://bit.ly/MapLabBZH_liste" target="_blank"><img src="https://raw.githubusercontent.com/grouan/bzh_fablab/master/img/wiki/cover_liste2_700x350.jpg" /></a>
 
 | **Permalien** |
 | :--- |
