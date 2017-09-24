@@ -11,6 +11,7 @@ La Liste est l'entrée de référence de la Carte. Elle présente l'ensemble des
 
 * **Liste exhaustive** des pôles, avec **module de tri**
 * **Affichage plein écran de la Carte**
+* Affichage de la **fiche complète du Pôle**
 * **Module de recherche**
 * Accès au **Wiki** (vous y êtes !)
 * Affichage **CSV** : pour export vers un tableur
