@@ -9,7 +9,7 @@ Vous pourrez directement :
 * Ajouter de nouvelles infos à un pôle
 * Modifier les informations d'un pôle
 * Suggérer des améliorations
-* Autres contributions
+* Proposer une contribution libre ("Autre")
 
 NB : vous ne modifiez pas directement le fichier source. Votre contribution me parvient par courriel et, après quelques vérifications d'usage, je modifie celui-ci et vous en informe via les réseaux sociaux.
 
