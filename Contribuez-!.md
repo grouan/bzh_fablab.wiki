@@ -1,6 +1,6 @@
-<img src="https://raw.githubusercontent.com/grouan/bzh_fablab/master/img/wiki/cover_contribuer_700px.jpg" alt="#MapLabBZH : Contribuez !" />
+<a href="http://guillaume-rouan.net/maplabbzh/maplabbzh_contribuer.php" target="_blank"><img src="https://raw.githubusercontent.com/grouan/bzh_fablab/master/img/wiki/cover_contribuer_700px.jpg" alt="#MapLabBZH : Contribuez !" /></a><br />
 
-Accédez à <a href="http://guillaume-rouan.net/maplabbzh/maplabbzh_contribuer.php" target="_blank">l'espace de contributions</a>. Vous pourrez directement :
+&rarr; Accédez à <a href="http://guillaume-rouan.net/maplabbzh/maplabbzh_contribuer.php" target="_blank">l'espace de contributions</a>. Vous pourrez directement :
 
 * Ajouter un nouveau pôle
 * Supprimer un pôle
