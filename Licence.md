@@ -12,12 +12,13 @@ L'ensemble de ce projet, sauf mention contraire, est placé sous licence libre d
 | Interactivité de la carte | Leaflet | http://leafletjs.com |
 | Icones FabLab MIT | Fab Foundation | http://www.fabfoundation.org |
 | Icones des marqueurs | ARSENIC | http://arsenicpaca.fr/iconotheque-mediation-numerique/ |
+| Framework CSS | Bulma | http://bulma.io |
 
 ## // Mentions
 Merci de mentionner la source pour tout usage :smile:
 
 > **#MapLabBZH**<br />
 > Titre : "Carte des FabLabs & Tiers-Lieux de Bretagne"<br />
-> Permalien : https://grouan.github.io/bzh_fablab/<br />
+> Permalien : https://guillaume-rouan.net/maplabbzh/<br />
 > Auteur : Guillaume Rouan<br />
-> Mention / Tag Réseaux sociaux : `@grouan #MapLabBZH`
+> Mention / Tag Réseaux sociaux : `@grouan` + `#MapLabBZH`
