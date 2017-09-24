@@ -7,8 +7,12 @@ La Carte est accessible sous différents formats :
 | :--- |
 | http://bit.ly/MapLabBZH_carte |
 
+1) Vous pouvez personnaliser le rendu visuel de la carte en ajoutant l'un des attributs Mapbox suivants :<br /><br />
+<code>streets</code>, <code>light</code>, <code>dark</code>, <code>satellite</code>, <code>streets-satellite</code>, <code>wheatpaste</code>, <code>streets-basic</code>, <code>comic</code>, <code>outdoors</code>, <code>run-bike-hike</code>, <code>pencil</code>, <code>pirates</code>, <code>emerald</code>, <code>high-contrast</code>
 
-&rarr; Pour intégrer la Carte à votre site web : [utilisez le code d'encapsulation](/grouan/bzh_fablab/wiki/Encapsuler-la-carte) (_embed code_)
+Exemple : Pour afficher la carte avec le rendu Noir&Blanc de Mapbox : http://guillaume-rouan.net/maplabbzh/fablabs_bretagne.php?mapbox=high-contrast
+
+2) &rarr; Pour intégrer la Carte à votre site web : [utilisez le code d'encapsulation](/grouan/bzh_fablab/wiki/Encapsuler-la-carte) (_embed code_)
 
 # // Liste
 <a href="http://bit.ly/MapLabsBZH_Liste" target="_blakn"><img src="https://raw.githubusercontent.com/grouan/bzh_fablab/master/img/wiki/cover_liste_700x350.jpg" /></a>
