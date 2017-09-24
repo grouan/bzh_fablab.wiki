@@ -1,13 +1,14 @@
-La Carte est accessible sous différents formats :
+La Carte est accessible sous différents formats, quel que soit votre appareil (ordinateur fixe, portable, tablette, smartphone...) :
 
 # // --- LA LISTE
-<a href="http://bit.ly/MapLabsBZH_Liste" target="_blakn"><img src="https://raw.githubusercontent.com/grouan/bzh_fablab/master/img/wiki/cover_liste_700x350.jpg" /></a>
+<a href="http://bit.ly/MapLabsBZH_Liste" target="_blank"><img src="https://raw.githubusercontent.com/grouan/bzh_fablab/master/img/wiki/cover_liste_700x350.jpg" /></a>
 
 | **Permalien** |
 | :--- |
 | http://bit.ly/MapLabBZH_liste |
 
 La Liste est l'entrée de référence de la Carte. Elle présente l'ensemble des fonctionnalités :
+
 * **Liste exhaustive** des pôles, avec **module de tri**
 * **Affichage plein écran de la Carte**
 * **Module de recherche**
