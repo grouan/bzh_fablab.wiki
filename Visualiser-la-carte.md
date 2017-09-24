@@ -8,8 +8,9 @@ La Carte est accessible sous différents formats :
 | http://bit.ly/MapLabBZH_liste |
 
 La Liste est l'entrée de référence de la Carte. Elle présente l'ensemble des fonctionnalités :
-* **Liste exhaustive** des pôles
+* **Liste exhaustive** des pôles, avec **module de tri**
 * **Affichage plein écran de la Carte**
+* **Module de recherche**
 * Accès au **Wiki** (vous y êtes !)
 * Affichage **CSV** : pour export vers un tableur
 * **DataLab** : espace de visualisation des données
