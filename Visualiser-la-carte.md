@@ -28,7 +28,7 @@ La Liste est l'entrée de référence de la Carte. Elle présente l'ensemble des
 | :--- |
 | http://bit.ly/MapLabBZH_carte |
 
-1) Vous pouvez visualiser la carte en plein écran ou l'intégrer à votre site web sous forme de widget. Pour **personnaliser le rendu visuel de la carte**, ajoutez à l'URL l'un des attributs <code>?mapbox=</code> suivants :<br /><br />
+1) Vous pouvez visualiser la carte en plein écran ou l'intégrer à votre site web sous forme de widget. Pour **personnaliser le fond de carte**, ajoutez à l'URL l'un des attributs <code>?mapbox=</code> suivants :<br /><br />
 <code>streets</code>, <code>light</code>, <code>dark</code>, <code>satellite</code>, <code>streets-satellite</code>, <code>wheatpaste</code>, <code>streets-basic</code>, <code>comic</code>, <code>outdoors</code>, <code>run-bike-hike</code>, <code>pencil</code>, <code>pirates</code>, <code>emerald</code>, <code>high-contrast</code>
 
 _Exemple : Pour afficher la carte avec le rendu Noir&Blanc contrasté de Mapbox, j'ajoute à l'URL de la carte <code>?mapbox=high-contrast</code> :_ <a href="http://guillaume-rouan.net/maplabbzh/fablabs_bretagne.php?mapbox=high-contrast" target="_blank">http://guillaume-rouan.net/maplabbzh/fablabs_bretagne.php?mapbox=high-contrast</a>
