@@ -1,6 +1,7 @@
 # // Ils en parlent
 | **Média** | **Titre** | **Permalien** |
 | :--- | :--- | :--- |
+| LabFab Rennes | Carte des FabLabs et tiers-lieux bretons | http://www.labfab.fr/carte-fablabs-breton/ |
 | France 3 Bretagne | En Bretagne : le printemps sera « maker » | http://france3-regions.blog.francetvinfo.fr/soyons-smart/2016/02/18/en-bretagne-le-printemps-sera-maker.html |
 | Ouest-France | Les labos de fabrication prolifèrent dans la région | http://www.labfab.fr/wp-content/uploads/2017/03/170328_FabLabs.pdf [PDF p/ LabFab] |
 | CCI Bretagne | Bzh- fablab : où sont les Fablabs, combien sont-ils en Bretagne ? | http://www.bretagne-economique.com/actualites/bzh-fablab-ou-sont-les-fablabs-combien-sont-ils-en-bretagne |
