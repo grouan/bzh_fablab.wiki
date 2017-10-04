@@ -7,6 +7,8 @@
 | CCI Bretagne | Bzh- fablab : où sont les Fablabs, combien sont-ils en Bretagne ? | http://www.bretagne-economique.com/actualites/bzh-fablab-ou-sont-les-fablabs-combien-sont-ils-en-bretagne |
 | GREF Bretagne | FabLabs. La Bretagne compte 61 labos de fabrication | http://www.gref-bretagne.com/Actualites/Revue-de-presse/FabLabs.-La-Bretagne-compte-61-labos-de-fabrication |
 | Unidivers | Les FAB LABS en Bretagne : au cœur d’une 3e Révolution industrielle ? | https://www.unidivers.fr/fab-labs-bretagne/ |
+| Movilab Bretagne | Cartographie des Tiers-Lieux | http://movilab.org/index.php?title=MoviLab_Bretagne#Cartographies |
+| Makers In Bretagne Sud (MIBS) | Lieux du Make | http://mibs.bzh/lieux |
 
 # // Contact Presse
 
