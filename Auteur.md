@@ -1,5 +1,5 @@
 ### Guillaume Rouan
-Social Media & Digital Communication Manager | Enseignant
+Digital Medias Manager
 
 :mailbox: contact [at] guillaume-rouan [point] net<br />
 
