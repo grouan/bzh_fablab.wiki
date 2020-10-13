@@ -19,7 +19,7 @@ La Carte recense les éléments suivants :
 | <img src="https://raw.githubusercontent.com/grouan/bzh_fablab/master/img/osm_marker_cantine.png" /> | **Cantines numériques / Coworking** | Lieux (business) d'échanges & de rencontres autour de l'innovation numérique affiliés au <a href="http://techplaces.co" target="_blank">Réseau des Cantines</a> ou plus largement lieux proposant (notamment) des espaces de cotravail (_coworking_) |
 | <img src="https://raw.githubusercontent.com/grouan/bzh_fablab/master/img/osm_marker_frenchtech.png" /> | **FrenchTech** | Établissements labellisés <a href="http://www.lafrenchtech.com" target="_blank">FrenchTech</a> |
 
-⚠️ Dès son origine, cette carte ne recense pas les Etablissements Publics Numériques (EPN), déjà recensés par ailleurs.<br />
+⚠️ Dès son origine, cette carte ne recense pas les Espaces Publics Numériques (EPN), déjà recensés par ailleurs.<br />
 ⚠️ Face aux sollicitations exponentielles de la part d'entreprises de coworking, et afin de conserver l'effiscience de cette carte selon ses orientations initiales, j'ai décidé de ne plus les recenser à partir d'octobre 2020.
 
 # // Affiner la nomenclature
