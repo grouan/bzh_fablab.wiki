@@ -13,8 +13,8 @@
 # // Contact Presse
 
 ### Pour toute information, contactez directement **Guillaume Rouan**<br />
-> :mailbox: contact [at] guillaume-rouan [point] net<br />
-> @grouan ➡️ [TWITTER](https://twitter.com/grouan) | [MASTODON](https://mamot.fr/@grouan) | [LINKEDIN](https://www.linkedin.com/in/grouan) | [BLOG](http://guillaume-rouan.net/blog/)
+> :mailbox: guillaume [at] netc [point] fr<br />
+> @grouan ➡️ [TWITTER](https://twitter.com/grouan) | [MASTODON](https://mamot.fr/@grouan) | [BLOG](http://guillaume-rouan.net/blog/)
 
 ### Logo
 > Téléchargez le logo (PNG, 250px/226px)<br />
