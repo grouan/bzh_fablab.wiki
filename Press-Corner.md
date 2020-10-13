@@ -13,7 +13,7 @@
 # // Contact Presse
 
 ### Pour toute information, contactez directement **Guillaume Rouan**<br />
-> :mailbox: guillaume [at] netc [point] fr<br />
+> :mailbox: guillaume [at] netc [dot] fr<br />
 > @grouan ➡️ [TWITTER](https://twitter.com/grouan) | [MASTODON](https://mamot.fr/@grouan) | [BLOG](http://guillaume-rouan.net/blog/)
 
 ### Logo
