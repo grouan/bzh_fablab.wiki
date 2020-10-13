@@ -1,6 +1,6 @@
 ### Guillaume Rouan
 Digital Medias Manager
 
-:mailbox: contact [at] guillaume-rouan [dot] net<br />
+:mailbox: guillaume [at] netc [dot] fr<br />
 
-@grouan ➡️ [TWITTER](https://twitter.com/grouan) | [MASTODON](https://mamot.fr/@grouan) | [LINKEDIN](https://www.linkedin.com/in/grouan) | [BLOG](http://guillaume-rouan.net/blog/)
+@grouan ➡️ [TWITTER](https://twitter.com/grouan) | [MASTODON](https://mamot.fr/@grouan) | [BLOG](http://guillaume-rouan.net/blog/)
