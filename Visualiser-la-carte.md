@@ -44,4 +44,4 @@ NB : vous pouvez également utiliser les attributs de personnalisation (Cf. 1).
 
 | **Permalien** |
 | :--- |
-| http://bit.ly/MapLabBZH_Article |
+| https://grouan.fr/2015/10/10/carte-des-fablab-de-bretagne |
